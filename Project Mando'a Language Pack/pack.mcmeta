@@ -1,0 +1,20 @@
+{
+  "pack": {
+    "pack_format": 16,
+    "description": "Adds the mando'a language to Minecraft.",
+    "supported_formats": {
+      "min_inclusive": 16,
+      "max_inclusive": 999
+	},
+    "min_format": [16, 0],
+    "max_format": [999, 0]
+  },
+  "language": {
+    "sw_ma": {
+        "name": "Mando'a",
+        "region": "Manda'yaim",
+        "bidirectional": false,
+        "code": "sw"
+    }
+  }
+}
