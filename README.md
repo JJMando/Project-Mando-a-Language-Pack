@@ -5,7 +5,7 @@ Project: Mando'a is a project by JJ Mando to add various Mandalorian things to M
 
 This language pack is a resource pack (vanilla compatible) that adds the "Mando'a" language to Minecraft.
 
-View the changelog for which specific words have been added to the pack.
+View the wiki for which specific words have been added to the pack.
 
 Download and install the .zip file for the resource pack. Feel free to look at the files in the pack through the folder provided on GitHub.
 
