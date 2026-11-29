@@ -7,4 +7,6 @@ This language pack is a resource pack (vanilla compatible) that adds the "Mando'
 
 View the changelog for which specific words have been added to the pack.
 
+Download and install the .zip file for the resource pack. Feel free to look at the files in the pack through the folder provided on GitHub.
+
 (This Language Pack will be in Alpha Releases until the entire dictionary from MandoCreator is finished and we move on to adding new words to the Language Pack, when we will shift into Beta Releases. Note: This is not an official MandoCreator project, I have just found their dictionary to be the most complete and reliable one, and they are actively fleshing the language out.)
